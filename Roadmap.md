@@ -1,3 +1,7 @@
+# Vision
+
+Vizzu envisions a user-friendly animated charting and data storytelling tool that empowers users to explore and present data effectively. With a focus on usability, our platform will enable users to uncover insights, create compelling visualizations, and seamlessly share their findings. We aim to cultivate a collaborative community that shares knowledge and expertise to enhance Vizzu continuously.
+
 # Roadmap
 
 Welcome to the roadmap page for Vizzu. This high-level overview provides a glimpse into the future of Vizzu's development.
@@ -56,3 +60,7 @@ allowing developers to integrate Vizzu more into their Python app or notebook.
 Furthermore, we are looking into expanding the range of supported data inputs popular in the Python ecosystem, like **Spark dataframe**. 
 
 Finally, we plan to separate display functionalities from core features making it easier to integrate ipyvizzu into a wider range of platforms and environments.
+
+## Improving Accessibility
+
+We aim to ensure that all users and contributors, regardless of their cognitive, developmental, intellectual, mental, physical, and/or sensory abilities, can have a seamless and inclusive experience with Vizzu. We are committed to updating our codebase, documentation, and other web assets to enhance accessibility. We may lack experience in this area and would appreciate any contributions or assistance from the community to help us create a more accessible and inclusive environment for everyone.
